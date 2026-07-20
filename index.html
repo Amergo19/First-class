@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Americaw Abite | Instructor</title>
+    <meta
+      name="description"
+      content="Personal website for Americaw Abite, an instructor at Ethiopian Defense University."
+    />
+    <style>
+      :root {
+        --bg: #04170d;
+        --panel: #0b2c1d;
+        --text: #f4fff7;
+        --muted: #b8d8c1;
+        --accent: #4ade80;
+        --accent-2: #2f8f5d;
+      }
+
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        background: linear-gradient(135deg, var(--bg), #14253f);
+        color: var(--text);
+      }
+
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+
+      .container {
+        width: min(1100px, calc(100% - 2rem));
+        margin: 0 auto;
+      }
+
+      header {
+        padding: 3rem 0 2rem;
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 2rem;
+        align-items: center;
+        background: rgba(15, 33, 57, 0.82);
+        padding: 2rem;
+        border-radius: 24px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+        backdrop-filter: blur(12px);
+      }
+
+      .hero h1 {
+        font-size: clamp(2rem, 3.2vw, 3rem);
+        margin: 0 0 0.8rem;
+      }
+
+      .hero p {
+        color: var(--muted);
+        font-size: 1.05rem;
+        margin: 0 0 1.2rem;
+      }
+
+      .badge {
+        display: inline-block;
+        background: linear-gradient(90deg, var(--accent), var(--accent-2));
+        color: #04111d;
+        font-weight: 700;
+        padding: 0.5rem 0.9rem;
+        border-radius: 999px;
+        margin-bottom: 1rem;
+      }
+
+      .profile-card {
+        background: linear-gradient(160deg, rgba(79, 209, 197, 0.18), rgba(124, 147, 255, 0.16));
+        border: 1px solid rgba(255,255,255,0.12);
+        border-radius: 20px;
+        padding: 1.5rem;
+        text-align: center;
+      }
+
+      .avatar {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--accent), var(--accent-2));
+        color: #03111f;
+        font-size: 2.4rem;
+        font-weight: 800;
+        display: grid;
+        place-items: center;
+        margin: 0 auto 1rem;
+      }
+
+      section {
+        padding: 1.2rem 0 0;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+      }
+
+      .card {
+        background: rgba(15, 33, 57, 0.8);
+        border: 1px solid rgba(255,255,255,0.1);
+        border-radius: 18px;
+        padding: 1.2rem;
+      }
+
+      .card h2 {
+        margin-top: 0;
+        font-size: 1.15rem;
+      }
+
+      .card p, .card li {
+        color: var(--muted);
+      }
+
+      ul { padding-left: 1.1rem; }
+
+      footer {
+        padding: 2rem 0 3rem;
+        color: var(--muted);
+        text-align: center;
+      }
+
+      @media (max-width: 760px) {
+        .hero, .grid { grid-template-columns: 1fr; }
+        .hero { padding: 1.3rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container hero">
+        <div>
+          <span class="badge">Instructor • Ethiopian Defense University</span>
+          <h1>Americaw Abite</h1>
+          <p>
+            Dedicated educator and mentor committed to building strong academic
+            foundations, promoting critical thinking, and inspiring students to
+            excel in their fields.
+          </p>
+          <p>
+            I teach with a focus on clarity, discipline, and practical understanding,
+            helping learners connect theory with real-world application.
+          </p>
+        </div>
+        <div class="profile-card">
+          <div class="avatar">AA</div>
+          <h2>Teaching with purpose</h2>
+          <p>
+            Passionate about learning, leadership, and the development of future professionals.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="grid">
+        <article class="card">
+          <h2>About Me</h2>
+          <p>
+            I am Americaw Abite, an instructor at Ethiopian Defense University,
+            where I strive to create an engaging learning environment that values
+            curiosity, responsibility, and excellence.
+          </p>
+        </article>
+        <article class="card">
+          <h2>Areas of Focus</h2>
+          <ul>
+            <li>Academic instruction and mentorship</li>
+            <li>Critical thinking and problem-solving</li>
+            <li>Professional growth and leadership development</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h2>Teaching Philosophy</h2>
+          <p>
+            I believe education should be both rigorous and inspiring. By combining
+            structured guidance with encouragement, students can gain confidence and
+            develop the skills needed to thrive.
+          </p>
+        </article>
+        <article class="card">
+          <h2>Contact</h2>
+          <p>
+            For academic or professional inquiries, please reach out via the
+            university channels or connect through professional networks.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>© 2026 Americaw Abite</p>
+      </div>
+    </footer>
+  </body>
+</html>
